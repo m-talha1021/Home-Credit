@@ -36,47 +36,6 @@ Key artefacts:
 
 ---
 
-## Repository layout
-
-```text
-.
-├── src/                         # importable, testable pipeline package
-│   ├── config.py                # paths, seeds, thresholds, team configuration
-│   ├── data_loader.py           # CSV loading, shape checks, stratified split
-│   ├── cleaning.py              # missingness taxonomy, anomalies, outlier audit
-│   ├── eda.py                   # target imbalance, risk profiles, statistical tests
-│   ├── features.py              # 20+ domain features + feature roles
-│   ├── preprocessing.py         # ColumnTransformer, OHE, target/frequency encoding
-│   ├── modeling.py              # OLS diagnostic, Logit/L1/L2, DT, RF, LightGBM
-│   ├── evaluation.py            # metrics, thresholds, curves, cost/error analysis
-│   ├── explainability.py        # odds ratios, L1 sparsity, SHAP, permutation
-│   ├── report_builder.py        # PDF report, slide deck, README leaderboard
-│   └── run_pipeline.py          # single-command orchestrator
-├── notebooks/
-│   └── HomeCredit_EndToEnd_Colab.ipynb
-├── scripts/
-│   ├── profile_raw.py           # quick raw-data profiling
-│   ├── download_data.py         # optional Kaggle CLI helper
-│   ├── run_all.ps1              # Windows one-command runner
-│   └── run_all.sh               # Linux / macOS runner
-├── config/
-│   └── team.json                # work-distribution names and ownership
-├── reports/
-│   ├── figures/                 # every chart in the PDF
-│   ├── tables/                  # audit tables, metrics JSON/CSV
-│   ├── predictions/             # held-out test probabilities
-│   ├── final_report.pdf         # generated
-│   └── submission.csv           # generated (optional)
-├── slides/
-│   └── project_walkthrough.pdf  # generated
-├── models/                      # generated joblib artefacts
-├── data/                        # raw data (git-ignored) — see below
-├── requirements.txt             # pinned dependencies
-├── Dockerfile
-└── README.md
-```
-
----
 
 ## 1. Setup
 
