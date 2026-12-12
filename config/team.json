@@ -1,0 +1,30 @@
+{
+  "team_name": "Home Credit Default Risk — Data Science Project Team",
+  "course": "Data Science Project (p230577)",
+  "members": [
+    {
+      "name": "Member 1 — replace with full name",
+      "phase": "Phase 1 — Data cleaning, missingness taxonomy, anti-leakage split",
+      "deliverable": "Missing-value audit, anomaly fixes, outlier table, split manifest",
+      "evidence": "Notebook §1; commits: <hash>, <hash>"
+    },
+    {
+      "name": "Member 2 — replace with full name",
+      "phase": "Phase 2 — EDA and statistical testing",
+      "deliverable": "Imbalance analysis, risk profiles, correlation audit, Mann–Whitney/chi-square tests",
+      "evidence": "Notebook §2; commits: <hash>, <hash>"
+    },
+    {
+      "name": "Member 3 — replace with full name",
+      "phase": "Phase 3 — Feature engineering, encoding and imbalance handling",
+      "deliverable": "Domain ratios, ColumnTransformer, target/frequency encoding, class weights and SMOTE",
+      "evidence": "Notebook §3; commits: <hash>, <hash>"
+    },
+    {
+      "name": "Member 4 — replace with full name",
+      "phase": "Phases 4–6 — Modelling, evaluation, explainability, report and slides",
+      "deliverable": "OLS diagnostic, Logit/L1/L2, trees, leaderboard, curves, odds ratios, SHAP, PDF, deck",
+      "evidence": "Notebook §4–6; commits: <hash>, <hash>"
+    }
+  ]
+}

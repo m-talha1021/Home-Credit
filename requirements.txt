@@ -1,0 +1,25 @@
+# Core runtime — pinned to the versions validated in this repository.
+# Python 3.10–3.12 (reference: 3.12.10).
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+lightgbm==4.6.0
+imbalanced-learn==0.13.0
+fpdf2==2.9.0
+pillow==13.0.0
+
+# Optional: the pipeline uses LightGBM's built-in TreeSHAP when shap is absent.
+# Install this only if you prefer shap's plotting helpers.
+# shap==0.46.0
+
+# Optional: only needed for Parquet caching of cleaned splits.
+# The pipeline automatically falls back to CSV.GZ when Parquet is unavailable.
+# pyarrow==26.0.1
+
+# Notebook-only dependencies (pre-installed on Google Colab).
+# jupyterlab==4.3.4
+# nbformat==5.11.1
