@@ -1,4 +1,4 @@
-# Home Credit Default Risk — End-to-End Data Science Project
+# Home Credit Default Risk — Data Science Project
 
 A leak-free binary classification pipeline that predicts whether a loan applicant will experience payment difficulties (`TARGET = 1`) or repay on time (`TARGET = 0`), built on the Home Credit `application_train.csv` / `application_test.csv` data.
 
