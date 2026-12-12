@@ -215,35 +215,7 @@ This README, the consolidated PDF report, the slide deck, pinned requirements, m
 
 ---
 
-## 5. Work distribution
-
-The submission requires a work-distribution page at the beginning of the report. Edit `config/team.json`:
-
-```json
-{
-  "team_name": "Your team name",
-  "members": [
-    {
-      "name": "Member name",
-      "phase": "Phase 1 — Data cleaning & split",
-      "deliverable": "Taxonomy, anomaly audit, split manifest",
-      "evidence": "Notebook §1, commit abc1234"
-    }
-  ]
-}
-```
-
-Then rerun:
-
-```bash
-python -c "from src.config import Config; from src.report_builder import build_report; build_report(Config())"
-```
-
-The report reads this file and renders the work-distribution page. Replace the placeholder names before submitting.
-
----
-
-## 6. Evaluation protocol (why the numbers are credible)
+## 5. Evaluation protocol (why the numbers are credible)
 
 1. Split raw rows 70/15/15 with stratification before any fitted transformation.
 2. CV is run **inside the training split**; every fold refits imputation, encoding, scaling and resampling.
@@ -255,7 +227,7 @@ The report reads this file and renders the work-distribution page. Replace the p
 
 ---
 
-## 7. Key results (to be refreshed by the pipeline)
+## 6. Key results (to be refreshed by the pipeline)
 
 The README leaderboard block is automatically updated by `python -m src.run_pipeline`. Models are ranked by mean cross-validated ROC-AUC; the held-out test columns are reported for final evaluation rather than used to select the winner. The report contains the full mandatory table with:
 
@@ -268,7 +240,7 @@ The README leaderboard block is automatically updated by `python -m src.run_pipe
 
 ---
 
-## 8. Troubleshooting
+## 7. Troubleshooting
 
 **`ImportError: Unable to find a usable engine` for parquet.**
 Some lab machines block the pyarrow DLL. The cleaner automatically falls back to compressed CSV (`cleaned_*.csv.gz`) — no action needed.
@@ -294,7 +266,7 @@ python -c "from src.config import Config; from src.report_builder import build_r
 
 ---
 
-## 9. Limitations and responsible use
+## 8. Limitations and responsible use
 
 * Only the application table is used; bureau, previous-application and instalment histories are natural next steps.
 * The split is random rather than temporal. Add out-of-time validation before production.
@@ -305,14 +277,14 @@ python -c "from src.config import Config; from src.report_builder import build_r
 
 ---
 
-## 10. Reproducibility notes
+## 9. Reproducibility notes
 
 * Seed: `42` for the split, CV, forests, LightGBM, SMOTE and bootstrap.
 * Python and package versions are recorded in `reports/tables/project_metadata.json`.
 * `reports/tables/model_comparison.csv` is the source of truth for the leaderboard; the PDF and README are regenerated from it.
 * `requirements.txt` is fully pinned. For an exact recreation, use the versions listed there.
 
-## 11. Citation
+## 10. Citation
 
 Home Credit Default Risk competition, Kaggle:
 <https://www.kaggle.com/competitions/home-credit-default-risk>
